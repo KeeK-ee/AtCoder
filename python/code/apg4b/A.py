@@ -1,1 +1,1 @@
-print("Hello, world!")
+print("a", "b", sep=" ", end='\n')
