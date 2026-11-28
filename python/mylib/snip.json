@@ -1,0 +1,74 @@
+{
+	"atcoder": {
+		"prefix": "atcoder",
+		"body": [
+			"# https://github.com/KeeK-ee/AtCoder/tree/main/cpp/mylib",
+			"import sys, math",
+			"from collections import defaultdict, deque, Counter",
+			"from heapq import heappush, heappop, heapify",
+			"from bisect import bisect_left, bisect_right, insort",
+			"from itertools import permutations, combinations, accumulate, groupby",
+			"from functools import lru_cache",
+			"",
+			"input = sys.stdin.readline",
+			"sys.setrecursionlimit(10**6)",
+			"",
+			"MOD = 998244353",
+			"# MOD = 1000000007",
+			"INF = 2000000000000000000",
+			"PI = 3.141592653589793238",
+			"abc = \"abcdefghijklmnopqrstuvwxyz\"",
+			"ABC = \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\"",
+			"DIR = \"URDL\"",
+			"def Yes(): print(\"Yes\")",
+			"def No(): print(\"No\")",
+			"",
+			"##########################################",
+			"",
+			"$0"
+		],
+		"description": "atcoder"
+	},
+	"print_separate": {
+		"prefix": "print_separate",
+		"body": [
+			"print(\"a\", \"b\", sep=\" \", end='\\n')"
+		],
+		"description": "print_separate"
+	},
+	"int_input": {
+		"prefix": "int_input",
+		"body": [
+			"int(input())"
+		],
+		"description": "int_input"
+	},
+	"input_strip": {
+		"prefix": "input_strip",
+		"body": [
+			"input().strip()"
+		],
+		"description": "input_strip"
+	},
+	"map_int_input_split": {
+		"prefix": "map_int_input_split",
+		"body": [
+			"map(int, input().split())"
+		],
+		"description": "map_int_input_split"
+	},
+	"list_map_int_input_split": {
+		"prefix": "list_map_int_input_split",
+		"body": [
+			"list(map(int, input().split()))"
+		],
+		"description": "list_map_int_input_split"
+	},
+	"for_i_in_range": {
+		"prefix": "for_i_in_range",
+		"body": [
+			"for i in range(0, 10, 1):"
+		],
+		"description": "for_i_in_range"
+	},
+}
